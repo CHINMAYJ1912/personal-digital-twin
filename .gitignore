@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+my_data.csv
+habit_log.csv
+anomaly_results.csv
+results/
+
+.env
+.streamlit/secrets.toml
